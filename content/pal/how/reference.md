@@ -1,16 +1,18 @@
 ---
-title: "Quick reference page"
+title: "Quick reference"
 date: 2026-09-14
 author: [ "Richard Cheney" ]
 description: "Once you have authenticated then how do you create a Partner Admin Link? This quick reference page includes a selection of methods and their CLI equivalents. The following pages after this one then run through a few scenarios."
 draft: false
-weight: 15
+weight: 50
 menu:
   side:
-    parent: pal
+    parent: pal-how
     identifier: pal-reference
 series:
-  - pal
+  - pal-how
+aliases:
+  - /pal/reference
 ---
 
 ## Introduction
@@ -33,7 +35,7 @@ Reminders:
 
 Security principal is the collective name for users, guests, service principals and managed identities on the Entra ID platform.
 
-The partner ID used throughout these examples will be 314159. This is not a valid Partner ID and will error. Use your own [Partner ID](/pal/theory/#what-is-the-partner-id).
+The partner ID used throughout these examples will be 314159. This is not a valid Partner ID and will error. Use your own [Partner ID](/pal/how/identities/#what-is-the-partner-id).
 
 Note that the [Microsoft.ManagementPartner REST API](https://github.com/Azure/azure-rest-api-specs/tree/main/specification/managementpartner/resource-manager/Microsoft.ManagementPartner/ManagementPartner) does not have the first-class REST documentation found for most Azure resource provider.
 
@@ -333,6 +335,6 @@ Install the [Az.ManagementPartner](https://www.powershellgallery.com/packages/Az
 
 ## Next
 
-We'll focus on standard user and guest IDs, including using the Portal once you have logged in as a user and switched to the customer's directory. This is all covered in the next page.
+We'll focus on standard user and guest IDs, including using the Portal once you have logged in as a user and switched to the customer's directory. This is all covered in the [User and guest IDs](/pal/identity/users/) page.
 
 After that we will move through a set of scenarios for service principals and managed identities.

@@ -1,16 +1,18 @@
 ---
-title: "PAL FAQ"
+title: "FAQ"
 date: 2025-10-10
 author: [ "Richard Cheney" ]
-description: "The Understanding PAL page helps to answer most of your questions on Partner Admin Link. Here you'll find a link to the main Microsoft FAQ for PAL, plus an option to ask more questions here."
+description: "The How does PAL work? section helps to answer most of your questions on Partner Admin Link. Here you'll find a link to the main Microsoft FAQ for PAL, plus an option to ask more questions here."
 draft: false
-weight: 1000
+weight: 60
 menu:
   side:
-    parent: pal
+    parent: pal-how
     identifier: pal-faq
 series:
-  - pal
+  - pal-how
+aliases:
+  - /pal/faq
 ---
 
 ## Microsoft Learn
@@ -34,6 +36,6 @@ Selection of the questions:
 
 ## Additional questions
 
-Additional questions and guidance that are not already covered in the main FAQ or in the [Understanding PAL](../theory) page will be added here.
+Additional questions and guidance that are not already covered in the main FAQ or in the [How does PAL work?](/pal/how/) section will be added here.
 
 If you have a question then please jump to the [Partner Admin Link](https://github.com/azurecitadel/azurecitadel/discussions/132) discussions page and post it there. Note that the discussion is public so please ensure there is nothing sensitive in your posts. We reserve the right to delete posts.

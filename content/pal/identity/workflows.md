@@ -4,18 +4,19 @@ date: 2025-10-10
 author: [ "Richard Cheney" ]
 description: "Workflows and pipelines commonly use service principals, authenticating with either a secret or preferably using an OpenID Connect federated credential. "
 draft: false
-weight: 40
+weight: 30
 menu:
   side:
-    parent: pal
+    parent: pal-identity
     identifier: pal-workflows
 aliases:
+  - /pal/workflows
   - /pal/pipeline
   - /pal/pipelines
   - /pal/workflow
   - /pal/cicd
 series:
-  - pal
+  - pal-identity
 tabs:
   - github
   - azure-cli
@@ -75,7 +76,7 @@ jobs:
       with:
         azcliversion: latest
         inlineScript: |
-          uri="https://management.azure.com/providers/Microsoft.ManagementPartner/${{ github.event.inputs.partnerId }}?api-version=2018-02-01"
+          uri="https://management.azure.com/providers/Microsoft.ManagementPartner/partners/${{ github.event.inputs.partnerId }}?api-version=2018-02-01"
           body='{"properties":{"partnerId":"${{ github.event.inputs.partnerId }}"}}'
 
           if [ "${{ github.event.inputs.action }}" = "Create" ]; then
@@ -228,10 +229,6 @@ We'll first see how to view them for service principals and for managed identiti
 1. Open **Federated credentials** in the left menu.
 1. Review the **Subject identifier or claims matching expression** for the OIDC trust relationship.
 
-    The example below shows a federated credential for GitLab.
-
-    ![Managed Identity federated credential for a GitLab repo's main branch](/pal/images/uami-fedcred.png)
-
   {{< /mode >}}
   {{< /modes >}}
 
@@ -314,4 +311,4 @@ See the [Mutable subjects in federated identity credentials](https://learn.micro
 
 ## Next
 
-Are you using Terraform and wish to embed the link within your Terraform config? See the next page for an azapi example.
+Are you using Terraform and wish to embed the link within your Terraform config? See the [Subscription vending machines](/pal/identity/subscription-vending/) page for an azapi example.
