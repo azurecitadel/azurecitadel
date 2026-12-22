@@ -4,19 +4,20 @@ date: 2025-10-10
 author: [ "Richard Cheney" ]
 description: "Do you need to create a Partner Admin Link for a service principal? And it has eligible RBAC role assignments? Can you authenticate using its secret or certificate? If so, follow this guide."
 draft: false
-weight: 30
+weight: 20
 menu:
   side:
-    parent: pal
+    parent: pal-identity
     identifier: pal-sp
 series:
-  - pal
+  - pal-identity
 tabs:
   - azure-cli
   - service-principal
 force_tabs: true
 aliases:
-  - sp
+  - /pal/credential
+  - /pal/sp
 ---
 
 ## Introduction brief
@@ -27,9 +28,9 @@ This page assumes that you are looking at an existing service principal that
 - has Azure RBAC role assignments with PEC eligible roles, and
 - you are allowed to use its secret or certificate for authentication.
 
-If you have a service principal or managed identity that you are using in a CI/CD pipeline then visit the [CI/CD pipelines & PAL](./cicd.md) page
+If you have a service principal or managed identity that you are using in a CI/CD pipeline then visit the [Workflows and pipelines](/pal/identity/workflows/) page
 
-If you are intending to "PAL tag" with a new and dedicated Partner Admin Link service principal that exists purely for recognition purposes then go to the [PAL tag with a service principal](./dedicated.md)
+If you are intending to "PAL tag" with a new and dedicated Partner Admin Link service principal that exists purely for recognition purposes then go to the [Resource Tagging](/pal/resource/) section
 {{< /flash >}}
 
 Note that you cannot create a Partner Admin Link for a service principal using the Azure Portal.
@@ -69,7 +70,7 @@ Note that you cannot create a Partner Admin Link for a service principal using t
     New-AzManagementPartner -PartnerId <partnerId>
     ```
 
-The additional AzManagementPartner cmdlets are the same as for managing links for [users](/pal/users/#creating-the-partner-admin-link).
+The additional AzManagementPartner cmdlets are the same as for managing links for [users](/pal/identity/users/#creating-the-partner-admin-link).
 
 {{< /mode >}}
 {{< mode title="Azure CLI" >}}
@@ -94,8 +95,6 @@ The additional AzManagementPartner cmdlets are the same as for managing links fo
 
 1. Install the Azure CLI's managementpartner extension.
 
-    The az management
-
     ```bash
     az extension add --name "managementpartner"
     ```
@@ -108,7 +107,7 @@ The additional AzManagementPartner cmdlets are the same as for managing links fo
     az managementpartner create --partner-id "<partnerId>"
     ```
 
-The additional Azure CLI commands are the same as for managing links for [users](/pal/users/#creating-the-partner-admin-link).
+The additional Azure CLI commands are the same as for managing links for [users](/pal/identity/users/#creating-the-partner-admin-link).
 
 ### Alternative using `az rest`
 
@@ -179,4 +178,8 @@ Partner Admin Link should now associate telemetry for all resources under the se
 
 ## Attestation
 
-{{% shared-content "pal/attestation" %}}
+<span id="core-info"></span>
+<span id="extended-info-with-assignments"></span>
+<span id="assignment-info-for-another-object-id"></span>
+
+[Self Attestation](https://gist.github.com/richeney/60f487bf788cfd52c89cfd7800d5adef#file-pal_attestation-md)

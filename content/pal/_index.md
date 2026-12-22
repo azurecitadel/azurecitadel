@@ -13,9 +13,6 @@ aliases:
   - /partneradminlink
   - /partners
   - /partners/pal
-series:
-  - pal
-layout: series
 ---
 
 ## Overview
@@ -28,9 +25,9 @@ At a surface level it is a simple mechanism. If you have a) have access to a cus
 
 The pages above give you advice on multiple scenarios for how partners are given access to customer environments and how you can configure Partner Admin Link to get the right recognition.
 
-- Need to quickly see how to configure Partner Admin Link as a user with PowerShell commands? Jump to the [user](/pal/users) page and select the PowerShell tab.
-- Need to do the same for a service principal? There is a [service principal](/pal/sp) page for that too.
-- What if it is a service principal with no client secret, used in a pipeline? We have example GitHub workflows for that on the [CI/CD](/pal/cicd) page, and plan to extend that for Azure DevOps and GitLab.
-- Need to understand how to approach it if you are using [Azure Lighthouse](/pal/lighthouse)? That is here too, plus we have a separate area dedicated to covering [example service offer definitions](/lighthouse) that will help you configure Partner Admin Link at scale.
+- Need to quickly see how to configure Partner Admin Link as a user with PowerShell commands? Jump to the [user](/pal/identity/users/) page and select the PowerShell tab.
+- Need to do the same for a service principal? There is a [service principal](/pal/identity/credential/) page for that too.
+- What if it is a service principal with no client secret, used in a pipeline? We have example GitHub workflows for that on the [CI/CD](/pal/identity/workflows/) page.
+- Need to understand how to approach it if you are using [Azure Lighthouse](/pal/identity/lighthouse/)? That is here too, plus we have a separate area dedicated to covering [example service offer definitions](/lighthouse) that will help you configure Partner Admin Link at scale.
 
-You may also have questions on how it works as a mechanism. The [Understanding PAL](/pal/theory) page should give you that grounding on how it all hangs together, and we will treat the [Frequently Asked Questions](/pal/faq) as a live document based on any questions we get asked and that you post on our [discussions](https://github.com/azurecitadel/azurecitadel/discussions/132) page.
+You may also have questions on how it works as a mechanism. The [How does PAL work?](/pal/how/) section should give you that grounding on how it all hangs together, and we will treat the [Frequently Asked Questions](/pal/how/faq/) as a live document based on any questions we get asked and that you post on our [discussions](https://github.com/azurecitadel/azurecitadel/discussions/132) page.

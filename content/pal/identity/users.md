@@ -4,14 +4,15 @@ date: 2025-10-10
 author: [ "Richard Cheney" ]
 description: "If you are have a user ID in a customer tenant then follow this page to configure Partner Admin Link. This is the primary use case covered in the Microsoft Learn docs but included here for completeness."
 draft: false
-weight: 20
+weight: 10
 menu:
   side:
-    parent: pal
+    parent: pal-identity
     identifier: pal-users
 series:
-  - pal
+  - pal-identity
 aliases:
+  - /pal/users
   - /pal/user
 tabs:
   - portal
@@ -177,4 +178,8 @@ The Partner Admin Link is between the tenantId.objectId and the partnerId as you
 
 ## Attestation
 
-{{% shared-content "pal/attestation" %}}
+<span id="core-info"></span>
+<span id="extended-info-with-assignments"></span>
+<span id="assignment-info-for-another-object-id"></span>
+
+[Self Attestation](https://gist.github.com/richeney/60f487bf788cfd52c89cfd7800d5adef#file-pal_attestation-md)

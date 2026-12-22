@@ -1,17 +1,18 @@
 ---
-title: "Using AzAPI in Terraform"
+title: "Subscription vending machines"
 date: 2026-02-16
 author: [ "Richard Cheney" ]
 description: "Here is an example Terraform config to create the Partner Admin Link using azapi_resource_action, useful in CI/CD and subscription vending machine situations."
 draft: false
-weight: 50
+weight: 40
 menu:
   side:
-    parent: pal
+    parent: pal-identity
     identifier: pal-azapi
 series:
-  - pal
+  - pal-identity
 aliases:
+  - /pal/azapi
   - /pal/terraform
 ---
 
@@ -25,7 +26,9 @@ Remember that each security principal can be linked to only one partner ID.
 The examples use 314159 as a placeholder as I won't be sharing the partner ID that I use for testing!
 {{< /flash >}}
 
-## Example Terraform config
+## Using AzAPI in Terraform
+
+### Example Terraform config
 
 There are multiple ways for azapi to authenticate as a service principal or managed identity.
 

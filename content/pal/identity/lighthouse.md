@@ -1,16 +1,18 @@
 ---
-title: "Azure Lighthouse & PAL"
+title: "Azure Lighthouse"
 date: 2025-10-10
 author: [ "Richard Cheney" ]
 description: "Combining Partner Admin Link with Azure Lighthouse reduces some of the administrative overhead. How does it differ compared to more traditional PAL configurations?"
 draft: false
-weight: 90
+weight: 50
 menu:
   side:
-    parent: pal
+    parent: pal-identity
     identifier: pal-lighthouse
 series:
- - pal
+ - pal-identity
+aliases:
+  - /pal/lighthouse
 ---
 
 ## In brief
@@ -64,4 +66,4 @@ If the Managed Service offers are published into the Azure Marketplace then the 
 
 ## Next
 
-In the next section we will look at a minimal Lighthouse definition, walk through the creation of the definition and assignment resources via the portal, and then how to PAL link the security principals.
+In the [Azure Lighthouse](/lighthouse/) section we will look at a minimal Lighthouse definition, walk through the creation of the definition and assignment resources via the portal, and then how to PAL link the security principals.
